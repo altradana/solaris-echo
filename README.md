@@ -2,7 +2,7 @@
 
 A modern, responsive travel guide website showcasing destinations, tours, and hotel accommodations with real-time database integration.
 
-**Live Demo**: Available at [your-domain.com](https://your-domain.com) | **GitHub**: [Your Repository Link]
+**Live Demo**: Available at [agusalit/solaris-echo](https://agusalit.github.io/solaris-echo/) | **GitHub**: [agusalit](https://github.com/agusalit/solaris-echo)
 
 ---
 
@@ -466,16 +466,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👥 Authors
 
-- **Your Name** - *Initial work* - [GitHub Profile](https://github.com/yourusername)
-
----
-
-## 📞 Support & Contact
-
-For questions, bugs, or suggestions:
-- **Email**: your.email@example.com
-- **GitHub Issues**: [Create an issue](https://github.com/yourusername/solaris-echo/issues)
-- **Contact Form**: Visit the website contact page
+- **Altra Dana** - *Initial work* - [altradana](https://github.com/altradana)
+- **Agus Alit** - *collaborator* - [agusalit](https://github.com/agusalit)
 
 ---
 
@@ -504,6 +496,6 @@ For questions, bugs, or suggestions:
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by Alit & Dana**
 
 *Last Updated: January 2026*
